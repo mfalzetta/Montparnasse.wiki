@@ -1,6 +1,10 @@
-## CEDAE: Alteração da inscrição de industrial para comercial
+# Baixar a conta da CEDAE
 
+**Histórico**
 Solicitamos a alteração da inscrição em out/2016, já adquirimos todos os equipamentos e estamos aguardando o agendamento da visita dos técnicos, que nunca ocorre.
 
-**Plano de ação: **
-Jorge e Geraldo vão à 
+**Plano de ação:**
+
+* Alterar a inscrição junto a CEDAE de industrial para residencial
+* Instalar um bloqueador de ar.
+* 
